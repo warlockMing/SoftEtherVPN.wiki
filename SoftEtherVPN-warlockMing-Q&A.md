@@ -7,4 +7,10 @@
 I download the code.ZIP and build it with VS2008,but it faild.
 
 can you help me?
-I am interesting in this program ,and i want to create some new tool
+I am interesting in this program ,and i want to create some new tool base SoftEtherVPN.
+
+maybe the verb of my vs2008 is incorrect now it is Microsoft Visual Studio 2008  Version 9.0.30729.1 SP.
+but i don't know how to change it to 9.0.30729.4462 QFE. 
+so  if you can ,please help me.
+
+
