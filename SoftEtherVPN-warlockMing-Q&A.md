@@ -4,4 +4,7 @@
 .\SW.c(4606): error C2065: 'VG_DLL_X64' : undeclared identifier
 
 
-I downloade the code.ZIP and build it with VS2008,but it faild.
+I download the code.ZIP and build it with VS2008,but it faild.
+
+can you help me?
+I am interesting in this program ,and i want to create some new tool
